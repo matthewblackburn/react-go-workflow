@@ -1,0 +1,1 @@
+import{Et as e,Ot as t,wt as n}from"./lucide-react-B7cwhe7o.js";var r=t(e(),1);n();var i=r.createContext(void 0);function a(e){let t=r.useContext(i);return e||t||`ltr`}export{a as t};

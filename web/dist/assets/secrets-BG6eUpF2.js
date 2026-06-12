@@ -1,0 +1,1 @@
+import{n as e}from"./index-yxJCNtz1.js";var t={list:t=>e.get(`/v1/secrets`,t),get:t=>e.get(`/v1/secrets/${t}`),create:t=>e.post(`/v1/secrets`,t),update:(t,n)=>e.patch(`/v1/secrets/${t}`,n),delete:t=>e.del(`/v1/secrets/${t}`)};export{t};
